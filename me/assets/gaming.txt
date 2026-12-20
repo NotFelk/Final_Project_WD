@@ -1,0 +1,15 @@
+MAIN TITLE:
+Gaming
+ 
+SUBHEADING: What I Play
+ 
+I've spent my entire life playing video-games. In high school, I participated in the High School Esports League and won the National Championship for Hearthstone and Overwatch. I love playing competitive shooter games! What draws me in is how much a single match comes down to individual decision-making under pressure. At the end of the day mechanical skill actually separates players, rather than just time invested.
+ 
+SUBHEADING: Beyond the Screen
+ 
+- Directing and designing my own game rather than just playing other people's
+- The strategy layer behind both games and cards is what keeps me hooked
+ 
+SUBHEADING: Why It All Connects
+ 
+Poker, competitive shooters, and building a game myself all come from the same place: I like understanding a system well enough to know exactly how it works and where the edges are. That mindset shows up whether I'm reading an opponent at the table, calling a rotation in CS2, or making a design decision on my own game.

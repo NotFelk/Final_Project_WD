@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gaming</title>
+</head>
+<body>
+
+<header>
+    <h1>Raymond Dong</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="depthcrush.html">Depth Crush</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <article>
+
+        <section>
+            <h2>What I Play</h2>
+            <p>I've spent my entire life playing video games. In high school, I participated in the High School Esports League and won the National Championship for Hearthstone and Overwatch. I love playing competitive shooter games! What draws me in is how much a single match comes down to individual decision-making under pressure. At the end of the day mechanical skill actually separates players, rather than just time invested.</p>
+        </section>
+
+        <section>
+            <h2>Beyond the Screen</h2>
+            <ul>
+                <li>Directing and designing my own game rather than just playing other people's</li>
+                <li>Texas Hold'em Poker</li>
+                <li>The strategy layer behind both games and cards is what keeps me hooked</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Why It All Connects</h2>
+            <p>Poker, competitive shooters, and building a game myself all come from the same place: I like understanding a system well enough to know exactly how it works and where the edges are. That mindset shows up whether I'm reading an opponent at the table, calling a rotation in CS2, or making a design decision on my own game.</p>
+        </section>
+
+        <figure>
+            <img src="assets/OverwatchEsports.jpg" alt="Team photo from a high school esports awards ceremony, five teammates standing together in front of a school step-and-repeat banner" width="800" height="600">
+            <figcaption>With my high school esports team at our awards ceremony.</figcaption>
+        </figure>
+
+    </article>
+</main>
+
+<footer>
+    <p><small>&copy; 2026 Raymond Dong</small></p>
+</footer>
+
+</body>
+</html>

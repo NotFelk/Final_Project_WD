@@ -1,0 +1,186 @@
+@font-face {
+  font-family: "MainFont";
+  src: url("../fonts/EncodeSansExpanded-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MainFontThin";
+  src: url("../fonts/EncodeSansExpanded-Thin.ttf") format("truetype");
+}
+
+body {
+  font-family: "MainFont", Arial, serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #dbe9f0;
+  background-color: #0b1d2a;
+  margin: 0;
+  padding: 0 20px;
+  background-color: #0b1d2a;
+  background-image: url("../assets/ocean.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1 {
+  font-family: "MainFont", Georgia, serif;
+  font-size: 2.4em;
+  color: #ffffff;
+  margin: 24px 0 8px 0;
+}
+
+h2 {
+  font-family: "MainFont", Arial, serif;
+  font-size: 1.6em;
+  color: #3fd0c9;
+  margin-bottom: 6px;
+}
+
+p {
+  font-family: "MainFont", Arial, sans-serif;
+  font-size: 1em;
+  margin-top: 0;
+}
+
+a:link {
+  color: #3fd0c9; text-decoration: none;
+}
+a:visited {
+  color: #9b8cff; 
+}
+a:hover   {
+  color: #ffffff; text-decoration: underline; 
+}
+a:active  {
+  color: #ff6b6b; 
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 18px;
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px 28px;
+  border: 2px solid #3fd0c9;
+  border-radius: 8px;
+  background-color: #12293a;
+}
+
+main::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.upperCase {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.floatRight {
+  float: right;
+  width: 40%;
+  margin: 0 0 12px 20px;
+}
+
+
+figure img {
+  width: 100%;
+  height: 100%;
+  border: 3px solid #3fd0c9;
+}
+
+figcaption {
+  font-size: 0.8em;
+  font-style: italic;
+  color: #9fb8c6;
+}
+
+
+#siteFooter {
+  clear: both;
+  text-align: center;
+  padding: 16px 0;
+  color: #9fb8c6;
+}
+#logo { width: 12em; height: auto; display: block; margin: 1em 0; }
+
+#logo .badge   { fill: #12293a; stroke: #3fd0c9; stroke-width: 4; }
+#logo .wave    { fill: none; stroke: #3fd0c9; stroke-width: 4; stroke-linecap: round; }
+#logo .fish { fill: #ffd166; }
+#logo .initials {
+  fill: #dbe9f0;
+  font-size: 44px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+
+#logo a:hover { text-decoration: none; }
+#logo a:hover .badge    { fill: #1b4a63; }
+#logo a:hover .fish { fill: #ff6b6b; }
+#logo a:hover .initials { fill: #3fd0c9; }
+#logo a:active          { opacity: 0.5; }
+
+/* ---------- Color mode toggle ---------- */
+.mode-toggle {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 2.75em;
+  height: 2.75em;
+  padding: 0.4em;
+  color: #dbe9f0;
+  background-color: transparent;
+  border: 2px solid #dbe9f0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.mode-toggle svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.mode-toggle:hover {
+  background-color: #1b4a63;
+}
+
+/* ---------- Light palette (applied when body has the class "light") ---------- */
+body.light {
+  background-color: #f4f7f9;
+  background-image: none;
+  color: #10283a;
+}
+body.light h1 {
+  color: #0b5f5a;
+}
+body.light h2 {
+  color: #0b5f5a;
+}
+body.light a:link {
+  color: #0b5f5a;
+}
+body.light a:visited {
+  color: #5a47c9;
+}
+body.light a:hover {
+  color: #10283a;
+}
+body.light .mode-toggle {
+  color: #10283a;
+  border-color: #10283a;
+}
+body.light .mode-toggle:hover {
+  background-color: #dbe9f0;
+}

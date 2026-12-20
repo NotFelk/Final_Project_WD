@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Different Sky | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" srcset="images/logo-2x.jpg 2x" width="56" height="56" alt="Different Sky logo: the hero in an orange hoodie in front of a solar eclipse">
+      <span>Different Sky</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="episodes.html">Episodes</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">An animated YouTube channel</p>
+        <h1>What if you were born into a completely different world?</h1>
+        <p class="lead">Every episode drops you into one "what if" and lets you live a day there, through the eyes of a kid who has never known anything else.</p>
+        <p><a class="button-link" href="episodes.html">See the episodes</a> <a class="button-link" href="https://www.youtube.com/@differentskytv">Watch on YouTube</a></p>
+      </div>
+      <img class="hero-image" src="images/hero-terrace.jpg" srcset="images/hero-terrace-2x.jpg 2x" width="800" height="450" alt="The hero and his grandfather on a glass-domed terrace above a Mars town at dusk, with a telescope set up beside them">
+    </section>
+
+    <section class="world-picker" id="world-box" aria-labelledby="picker-heading">
+      <p class="eyebrow" id="world-name">World 1 of 3 &middot; The 400-Year Spaceship</p>
+      <h2 id="picker-heading">Pick a world</h2>
+      <p id="world-text" class="world-text" aria-live="polite">You were born on a ship that left Earth 400 years ago. You've never seen the sky.</p>
+      <button type="button" id="world-button" class="button">Show me another world</button>
+    </section>
+
+    <section class="trailer" aria-labelledby="trailer-heading">
+      <div class="trailer-text">
+        <h2 id="trailer-heading">Watch the start of the pilot</h2>
+        <p>The opening of Episode 1, <em>What If You Were Born on a 400-Year Spaceship?</em> Your sun turns on at 6 a.m. every day, and it has for 400 years. The story is told in second person, so you aren't watching a world. You're inside it.</p>
+        <p><a href="episodes.html#ep01">Read about Episode 1</a></p>
+      </div>
+      <video class="trailer-video" width="270" height="480" controls preload="metadata" poster="media/pilot-poster.jpg">
+        <source src="media/pilot-clip.mp4" type="video/mp4">
+        Your browser does not support HTML video. <a href="media/pilot-clip.mp4">Download the clip</a> instead.
+      </video>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="tagline">A new world every episode. Same you. Different sky.</p>
+    <p>Watch on YouTube: <a href="https://www.youtube.com/@differentskytv">@differentskytv</a> &middot; Instagram and TikTok: <a href="https://www.instagram.com/differentsky.tv/">@differentsky.tv</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

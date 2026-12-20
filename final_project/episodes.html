@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Different Sky | Episodes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" srcset="images/logo-2x.jpg 2x" width="56" height="56" alt="Different Sky logo: the hero in an orange hoodie in front of a solar eclipse">
+      <span>Different Sky</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="episodes.html" aria-current="page">Episodes</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="eyebrow">Season one</p>
+    <h1>Episodes</h1>
+    <p class="lead">Every episode is a different world. The premise is always simple enough to grasp in half a second.</p>
+
+    <div class="filters" role="group" aria-label="Filter episodes">
+      <button type="button" class="filter-button" data-status="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-button" data-status="pilot" aria-pressed="false">Pilot</button>
+      <button type="button" class="filter-button" data-status="production" aria-pressed="false">In production</button>
+      <button type="button" class="filter-button" data-status="development" aria-pressed="false">In development</button>
+    </div>
+    <p id="episode-count" class="episode-count" aria-live="polite">Showing 3 episodes</p>
+
+    <div class="episode-list">
+      <article class="episode pilot sky-ship" id="ep01">
+        <img src="images/ep01-thumbnail.jpg" srcset="images/ep01-thumbnail-2x.jpg 2x" width="640" height="360" alt="Thumbnail for Episode 1: the hero in his orange hoodie in front of a window showing a planet, with the words 'We never landed.'">
+        <p class="status">Episode 1 &middot; Pilot</p>
+        <h2>What if you were born on a 400-year spaceship?</h2>
+        <p>You were born on a ship that left Earth 400 years ago, and you've never seen the sky. Today you turn twenty, and a machine picks your job for life. It picks one nobody has heard of.</p>
+        <p><a href="https://www.youtube.com/@differentskytv">Watch Episode 1 on YouTube</a></p>
+      </article>
+
+      <article class="episode production sky-mars" id="ep02">
+        <img src="images/ep02-thumbnail.jpg" srcset="images/ep02-thumbnail-2x.jpg 2x" width="640" height="360" alt="Rough thumbnail for Episode 2: a close-up of the hero under a glass dome, with the words 'Five minutes left.'">
+        <p class="status">Episode 2 &middot; In production</p>
+        <h2>What if you lived on Mars when the sun went out?</h2>
+        <p>The sun went out eight minutes ago. On Mars the light takes thirteen and a half minutes to arrive, so you have about five minutes of afternoon left, and no way of knowing.</p>
+      </article>
+
+      <article class="episode development sky-sea" id="ep03">
+        <div class="coming-soon" role="img" aria-label="Episode 3 artwork coming soon">
+          <p>Artwork coming soon</p>
+        </div>
+        <p class="status">Episode 3 &middot; In development</p>
+        <h2>What if you woke up and the ocean was gone?</h2>
+        <p>The sea disappears overnight with your mother's fishing boat still on it. While your whole town runs uphill, you walk the other way.</p>
+      </article>
+    </div>
+
+    <section class="stills" aria-labelledby="stills-heading">
+      <h2 id="stills-heading">Inside Episode 2</h2>
+      <p>Environment renders from the Mars episode. Each world is designed with real thought behind it: who built it, how people live, and what the streets look like at the end of the day.</p>
+      <div class="stills-grid">
+        <figure>
+          <img src="images/ep02-street-afternoon.jpg" srcset="images/ep02-street-afternoon-2x.jpg 2x" width="640" height="360" alt="The hero walks down a shop-lined street under the glass dome in warm afternoon light, carrying a case">
+          <figcaption>The street under the dome, in the afternoon.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ep02-street-night.jpg" srcset="images/ep02-street-night-2x.jpg 2x" width="640" height="360" alt="The same street at night, lit by lamps and shop windows under a black, starry sky">
+          <figcaption>The same street, after the sun goes out.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="tagline">A new world every episode. Same you. Different sky.</p>
+    <p>Watch on YouTube: <a href="https://www.youtube.com/@differentskytv">@differentskytv</a> &middot; Instagram and TikTok: <a href="https://www.instagram.com/differentsky.tv/">@differentsky.tv</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

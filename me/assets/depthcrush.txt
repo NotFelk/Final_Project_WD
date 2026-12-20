@@ -1,0 +1,16 @@
+MAIN TITLE:
+Depth Crush
+
+SUBHEADING: What Depth Crush Is
+
+Depth Crush is a co-op horror game I'm developing with one other person under our studio, Hungry Squid. A crew pilots a submarine into the deep ocean to collect marine samples — the sub itself is relatively safe, but someone has to suit up and leave it to repair damage or refuel, out in open water with whatever's down there waiting.
+
+SUBHEADING: How I Work on It
+
+- I don't write code myself — I direct the design, scope, and creative decisions
+- AI-assisted development handles the implementation
+- We're a two-person team right now, with plans to bring more people on at the testing stage
+
+SUBHEADING: Design Goals
+
+I want sound design to be the game's strongest feature. This is a game meant to be played with headphones on. Runs are self-contained with no progression carried between sessions, and most of the tension is meant to live in the descent, with a short, rewarding trip back to the surface.
